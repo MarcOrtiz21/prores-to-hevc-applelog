@@ -18,8 +18,13 @@ Lotes/
 *.partial.mov
 *.log
 
-# Personal batch definitions (use Ejecutar-Lote.example.ps1 as template)
+# Personal batch definitions (use example files as template)
 scripts/Ejecutar-Lote.ps1
+scripts/macos/ejecutar_lote.sh
+
+# Python cache
+__pycache__/
+*.pyc
 
 # OS metadata
 .DS_Store

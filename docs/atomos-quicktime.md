@@ -55,7 +55,7 @@ archivo.mov
 
 ## 3. Cómo funciona `Patch-QuickTimeAtoms` paso a paso
 
-En lugar de depender de Python (`exiftool`, `atomicparsley`, etc.), el parcheador implementado en `Convertir.ps1` / `Convertir-Lote.ps1` manipula el contenedor directamente sobre bytes en .NET / PowerShell:
+En lugar de depender de herramientas externas (`exiftool`, `atomicparsley`, etc.), el parcheador manipula el contenedor directamente sobre bytes —en **PowerShell/.NET puro** en Windows (`Convertir.ps1` / `Convertir-Lote.ps1`) y con el **mismo algoritmo exacto en Python 3 stdlib** en macOS (`scripts/macos/qt_atoms.py` y embebido en `convert_prores_to_hevc.command`):
 
 1. **Extracción desde el origen (`Get-SourceQtAtoms`)**:
    * Lee las cajas top-level del `.mov` ProRes original sin cargar `mdat` en memoria (solo lee el `moov`, que ocupa unos pocos KB–MB).
