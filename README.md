@@ -32,6 +32,12 @@ prores-to-hevc-applelog/
 ├── docs/
 │   ├── encoding-y-gop.md          # 4:2:2 10-bit, 150 Mbps, GOP 60 vs B-frames, -noautorotate y benchmarks
 │   └── atomos-quicktime.md        # Cómo funciona el parcheador binario ("atomizador") y el fix BM Cam 1.5
+├── mpv/
+│   ├── README.md                  # Spec y porqué técnico: 4K60 4:2:2 10-bit en Windows, OLED DCI-P3 e interfaz IINA
+│   ├── mpv.conf                   # Configuración optimizada (CPU 16 hilos + vd-queue + D3D11 + DCI-P3)
+│   ├── input.conf                 # Atajos de teclado
+│   └── scripts/
+│       └── iina_osc.lua           # Interfaz flotante estilo IINA 1.4 (píldora + Lista + Vídeo/Audio/Subtítulos)
 └── scripts/
     ├── Convertir.cmd              # Lanzador doble clic (modo carpeta Masters/ -> HEVC/)
     ├── Convertir.ps1              # Conversor simple (Masters/ -> HEVC/) con parcheo QuickTime
@@ -108,6 +114,7 @@ Datos medidos sobre metraje real de iPhone 15 Pro Max (ProRes 422 HQ 10-bit, aud
 
 * [Arquitectura de codificación, GOP de 60, B-frames y clips verticales](docs/encoding-y-gop.md)
 * [El "atomizador": parcheo binario de átomos QuickTime (`colr`, `logs`, `moov/meta`, `faststart`) y fix Blackmagic Cam 1.5](docs/atomos-quicktime.md)
+* [Reproducción fluida 4K60 4:2:2 10-bit en Windows con `mpv` e interfaz estilo IINA](mpv/README.md)
 
 ## Licencia
 
