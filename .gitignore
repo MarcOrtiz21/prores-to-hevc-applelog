@@ -1,0 +1,28 @@
+# FFmpeg binaries (download separately)
+bin/
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+
+# Working media folders & test files
+Masters/
+HEVC/
+Pruebas/
+Logs/
+Lotes/
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.mkv
+*.partial.mov
+*.log
+
+# Personal batch definitions (use Ejecutar-Lote.example.ps1 as template)
+scripts/Ejecutar-Lote.ps1
+
+# OS metadata
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
